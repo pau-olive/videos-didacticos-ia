@@ -1,0 +1,12 @@
+# Salida de Manim (vídeos renderizados, fotogramas parciales, textos cacheados)
+media*/
+# Voces generadas (se regeneran solas con edge-tts)
+voces/*.mp3
+voces/*.tmp
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+logs/
+.env
