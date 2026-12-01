@@ -149,7 +149,7 @@ docs/                   portada, GIF y capturas
 
 ## Estado y siguientes pasos
 
-Funcional. Con la imagen de Docker de este repositorio se han comprobado en modo `dry` los guiones de `v00` a `v08` y se ha renderizado la demo desde un clon limpio. Los vídeos renderizados no están en el repositorio por tamaño; se generan con los scripts.
+Funcional. Con la imagen de Docker de este repositorio se han ejecutado en modo `dry` (sin errores) los guiones de `v00` a `v08`, se ha renderizado la demo a 480p con `./render.sh demo_corta` y se han sacado fotogramas reales de `v04`, `v07` y `v21` con `-s`. Los vídeos renderizados no están en el repositorio por tamaño; se generan con los scripts.
 
 Siguientes pasos posibles:
 
